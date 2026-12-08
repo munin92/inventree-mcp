@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "fastmcp>=4.1.0",
+    "fastmcp>=4.2.7",
     "httpx>=0.29.0",
     "pydantic-settings>=2.16.3",
     "uvicorn>=0.54.0",
